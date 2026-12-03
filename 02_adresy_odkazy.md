@@ -15,8 +15,8 @@ Element `<a>` (anchor = kotva) slúži na **vytváranie odkazov**, ktoré použ�
 ### 1️⃣ **Základný odkaz na inú stránku**
 
 ```html
-<a href="./about.html">O nás</a>
-<a href="./kontakt/index.html">Kontakt</a>
+<a href="about.html">O nás</a>
+<a href="kontakt/index.html">Kontakt</a>
 ```
 
 **Atribúty:**
@@ -177,7 +177,7 @@ moj-web/
 ### **Scenár 3:** Si v `index.html`, chceš odkaz na stránku v priečinku `kontakt/`
 
 ```html
-<a href="./kontakt/index.html">Kontaktuj nás</a>
+<a href="kontakt/index.html">Kontaktuj nás</a>
 ```
 
 ---
@@ -188,11 +188,11 @@ moj-web/
 
 ```html
 <!-- ❌ ZLYHÁ: -->
-<img src="./images/moja fotka.jpg" alt="Fotka">
+<img src="images/moja fotka.jpg" alt="Fotka">
 
 <!-- ✅ SPRÁVNE: -->
-<img src="./images/moja-fotka.jpg" alt="Fotka">
-<img src="./images/moja_fotka.jpg" alt="Fotka">
+<img src="images/moja-fotka.jpg" alt="Fotka">
+<img src="images/moja_fotka.jpg" alt="Fotka">
 ```
 
 **Pravidlo:** Nikdy nepoužívaj medzery! Nahraď ich **pomlčkou `-`** alebo **podčiarkovníkom `_`**
@@ -203,14 +203,14 @@ moj-web/
 
 ```html
 <!-- ❌ ZLYHÁ: -->
-<img src="./images/Fotka_Žiakov.JPG" alt="Žiaci">
-<link rel="stylesheet" href="./css/Štýly.css">
-<a href="./Kontakt.html">Kontakt</a>
+<img src="images/Fotka_Žiakov.JPG" alt="Žiaci">
+<link rel="stylesheet" href="css/Štýly.css">
+<a href="Kontakt.html">Kontakt</a>
 
 <!-- ✅ SPRÁVNE: -->
-<img src="./images/fotka-ziakov.jpg" alt="Žiaci">
-<link rel="stylesheet" href="./css/styly.css">
-<a href="./kontakt.html">Kontakt</a>
+<img src="images/fotka-ziakov.jpg" alt="Žiaci">
+<link rel="stylesheet" href="css/styly.css">
+<a href="kontakt.html">Kontakt</a>
 ```
 
 **Pravidlá pre názvy súborov a priečinkov:**
@@ -235,7 +235,7 @@ moj-web/
 <img src="C:\Users\Jano\Desktop\moj-web\images\logo.png" alt="Logo">
 
 <!-- ✅ SPRÁVNE: -->
-<img src="/images/logo.png" alt="Logo">
+<img src="images/logo.png" alt="Logo">
 ```
 
 **Pravidlo:** Nikdy nepoužívaj `C:\`, `D:\` a podobné cesty!
@@ -258,10 +258,10 @@ moj-web/
 
 ```html
 <!-- ❌ ZLYHÁ: -->
-<img src=".\images\logo.png" alt="Logo">  <!-- Windows spôsob -->
+<img src="images\logo.png" alt="Logo">  <!-- Windows spôsob -->
 
 <!-- ✅ SPRÁVNE: -->
-<img src="./images/logo.png" alt="Logo">  <!-- Web spôsob -->
+<img src="images/logo.png" alt="Logo">  <!-- Web spôsob -->
 ```
 
 **Pravidlo:** Vždy používaj **lomítko `/`** (nie spätné lomítko `\`)
@@ -282,7 +282,7 @@ Element `<img>` slúži na **vloženie obrázka** priamo do HTML stránky.
 ###  **Obrázok**
 
 ```html
-<img src="./images/logo.png" alt="Logo našej firmy">
+<img src="images/logo.png" alt="Logo našej firmy">
 ```
 
 **Povinné atribúty:**
@@ -324,12 +324,12 @@ Element `<img>` slúži na **vloženie obrázka** priamo do HTML stránky.
 
 ### **Odkazy `<a>`:**
 ```html
-<a href="./about.html">O nás</a>
+<a href="about.html">O nás</a>
 <a href="https://google.com" target="_blank" rel="noopener">Google</a>
 <a href="#kontakt">Kontakt</a>
 ```
 
 ### **Obrázky `<img>`:**
 ```html
-<img src="./images/logo.png" alt="Logo">
+<img src="images/logo.png" alt="Logo">
 ```
