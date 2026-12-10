@@ -1,6 +1,6 @@
 # HTML: poznámky na zopakovanie
 
-Pri každom prvku nájdeš, na čo slúži, či je **párový** alebo **nepárový**, príklad a odkaz na dokumentáciu **MDN Web Docs**.
+Tieto poznámky si otvor vždy, keď si nie si istý/á, ako sa niečo píše. Pri každom prvku nájdeš, na čo slúži, či je **párový** alebo **nepárový**, príklad a odkaz na dokumentáciu **MDN Web Docs**.
 
 > 💡 **Ako používať MDN:** stránky sú v angličtine (použi preklad v prehliadači, ak potrebuješ). Väčšina stránok prvkov má hneď hore okno **Try it**, v ktorom môžeš kód upraviť a hneď vidíš výsledok. Nižšie nájdeš aj zoznam **atribútov** daného prvku.
 
@@ -25,9 +25,8 @@ Pri každom prvku nájdeš, na čo slúži, či je **párový** alebo **nepárov
 | `<a>` | odkaz | párový |
 
 
-
 **Párový tag** má otvárací `<p>` a zatvárací `</p>` tag a obsah je medzi nimi.
-**Nepárový tag** nemá zatvárací tag a nemá žiadny obsah medzi tagmi, napr. `<img>`, `<br>`, `<hr>`, `<meta>`.
+**Nepárový tag** nemá zatvárací tag a nemá žiadny obsah medzi tagmi, napr. `<img>`, `<meta>`.
 
 **Atribút** je doplňujúca informácia v otváracom tagu v tvare `názov="hodnota"`, napr. `<a href="stranka.html">`. Tu `href` je atribút a `"stranka.html"` jeho hodnota.
 
@@ -93,7 +92,7 @@ Pri každom prvku nájdeš, na čo slúži, či je **párový** alebo **nepárov
 
 - `<h1>` je najdôležitejší (najväčší), `<h6>` najmenej dôležitý.
 - Na stránke by mal byť **iba jeden `<h1>`**: hlavný názov stránky.
-- Nadpisy nepoužívaj len na zväčšenie písma. Slúžia na **členenie obsahu**.
+- Nadpisy nepoužívaj len na zväčšenie písma, na to bude CSS. Slúžia na **členenie obsahu**.
 - Nepreskakuj úrovne: za `<h1>` nasleduje `<h2>`, nie rovno `<h4>`.
 
 📖 MDN: [`<h1>`–`<h6>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/Heading_Elements)
@@ -110,7 +109,7 @@ Pri každom prvku nájdeš, na čo slúži, či je **párový** alebo **nepárov
 ```
 
 - Slúži na súvislý text. Každý odsek je samostatný `<p>`.
-- Enter v kóde **nevytvorí** nový odsek. Prehliadač ho ignoruje, nový odsek vytvoríš len novým `<p>`.
+- Enter v kóde **nevytvorí** nový odsek. Prehliadač ho ignoruje, nový odsek vytvoríš len novým `<p>`Každý text, ktorý bude na stránke musí byť v nejakom elemente, nemôže sa len tak ponevierať.
 
 📖 MDN: [`<p>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/p)
 
@@ -118,7 +117,7 @@ Pri každom prvku nájdeš, na čo slúži, či je **párový** alebo **nepárov
 
 ## 4. Zoznamy: `<ul>`, `<ol>`, `<li>`
 
-**Typ:** všetky tri sú párové
+Všetky tri sú párové
 
 | Prvok | Názov | Výsledok |
 |---|---|---|
@@ -128,15 +127,15 @@ Pri každom prvku nájdeš, na čo slúži, či je **párový** alebo **nepárov
 
 ```html
 <ul>
-    <li>Korčule</li>
-    <li>Hokejka</li>
-    <li>Prilba</li>
+    <li>Vajíčka</li>
+    <li>Maslo</li>
+    <li>Cibuľka</li>
 </ul>
 
 <ol>
-    <li>Prvý polčas</li>
-    <li>Prestávka</li>
-    <li>Druhý polčas</li>
+    <li>Roztopíme maslo</li>
+    <li>Pridáme vajíčka</li>
+    <li>Miešane do požadovanej konzistencie</li>
 </ol>
 ```
 
@@ -163,8 +162,7 @@ Pri každom prvku nájdeš, na čo slúži, či je **párový** alebo **nepárov
 |---|---|
 | **`src`** | *source*, zdroj. **Cesta k obrázku** (kde sa súbor nachádza). |
 | **`alt`** | *alternative text*, **alternatívny text**. Zobrazí sa, ak sa obrázok nenačíta, a číta ho čítačka obrazovky nevidiacim. Opíš v ňom, čo je na obrázku. |
-| `width` | šírka obrázka v pixeloch (voliteľné) |
-| `height` | výška obrázka v pixeloch (voliteľné) |
+
 
 > ⚠️ Atribút `alt` píš **vždy**. Je dôležitý pre prístupnosť aj pre vyhľadávače.
 
@@ -186,7 +184,7 @@ Pri každom prvku nájdeš, na čo slúži, či je **párový** alebo **nepárov
 | `<strong>` | **dôležitý** text | hrubé písmo |
 | `<em>` | *zdôraznený* text (emphasis) | kurzíva |
 
-Používajú sa **v texte**, napríklad vnútri `<p>` alebo `<li>`.
+Používajú sa **v texte**, napríklad vnútri `<p>` alebo `<li>`. Je dôležitý pre prístupnosť aj pre vyhľadávače. 
 
 📖 MDN:
 - [`<strong>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/strong)
@@ -199,7 +197,7 @@ Používajú sa **v texte**, napríklad vnútri `<p>` alebo `<li>`.
 **Typ:** párový (medzi tagmi je text, na ktorý sa dá kliknúť)
 
 ```html
-<a href="https://sk.wikipedia.org/wiki/Futbal" target="_blank">Futbal na Wikipédii</a>
+<a href="https://github.com/srandykopec/2_web_mok/blob/27fe8e7003693a264089beb89a7a7c8ea5f5f2fe/02_adresy_odkazy.md" target="_blank">Takto sme sa učili absolútne a relatívne adresy</a>
 ```
 
 | Atribút | Význam |
@@ -235,40 +233,6 @@ sport/
 - Z `hokej.html` na obrázok: `../images/lopta.svg`
 
 📖 MDN: [`<a>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a)
-
----
-
-## 8. Ďalšie prvky z cvičení
-
-### Zalomenie riadku `<br>` (nepárový)
-```html
-<p>Prvý riadok<br>Druhý riadok</p>
-```
-Zalomí riadok bez vytvorenia nového odseku.
-📖 MDN: [`<br>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/br)
-
-### Vodorovná čiara `<hr>` (nepárový)
-```html
-<hr>
-```
-Oddelí jednu tematickú časť od druhej.
-📖 MDN: [`<hr>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/hr)
-
-### Vloženie YouTube / Spotify: `<iframe>` (párový)
-```html
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ID_VIDEA"
-        title="Video o hokeji" allowfullscreen></iframe>
-```
-`<iframe>` je „okno" do inej stránky. Kód (**embed code**) získaš na YouTube cez **Zdieľať → Vložiť**, na Spotify cez **tri bodky → Zdieľať → Vložiť**. Skopíruješ celý `<iframe …></iframe>` a vložíš do `<body>`.
-
-| Atribút | Význam |
-|---|---|
-| `src` | adresa vkladaného obsahu |
-| `width`, `height` | šírka a výška „okna" |
-| `title` | popis obsahu (pre čítačky obrazovky) |
-| `allowfullscreen` | povolí zobrazenie na celú obrazovku |
-
-📖 MDN: [`<iframe>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe)
 
 ---
 
